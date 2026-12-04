@@ -1,5 +1,6 @@
 import React from "react";
 import axios from "axios";
+import { Link } from "react-router-dom";
 
 export default function Createpost() {
   const submitHandler = async (e) => {
@@ -45,6 +46,21 @@ export default function Createpost() {
           Post
         </button>
       </form>
+
+      <div className="w-full flex justify-center items-center gap-10">
+        <Link
+          to="/"
+          className="bg-[#633ea7] w-30 text-center py-2 rounded-lg active:scale-95"
+        >
+          Home
+        </Link>
+        <Link
+          to="/feed"
+          className="bg-[#077889] w-30 text-center py-2 rounded-xl active:scale-95"
+        >
+          Feed
+        </Link>
+      </div>
     </div>
   );
 }
