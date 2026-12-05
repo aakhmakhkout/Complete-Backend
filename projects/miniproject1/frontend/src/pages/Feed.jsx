@@ -28,7 +28,7 @@ export default function Feed() {
         </Link>
       </div>
       <div className="w-full h-0.5 bg-white/20 mb-2"></div>
-      <div className="w-[90%] h-70 flex gap-5 flex-wrap">
+      <div className="w-[90%] flex gap-5 flex-wrap">
         {posts.map((val) => {
           return (
             <div
